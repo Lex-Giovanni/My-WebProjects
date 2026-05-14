@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #f8fafc;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.main-layout {
+    display: grid;
+    grid-template-columns: 1fr 450px;
+    gap: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.senha-principal {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 2rem;
+    border-radius: 20px;
+    border: 2px solid #38bdf8;
+}
+
+#numero-senha {
+    font-size: 8rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+#nome-exibicao {
+    font-size: 1.8rem;
+    margin-top: 10px;
+    color: #94a3b8;
+}
+
+.guiche-container {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 10px;
+    align-items: end;
+}
+
+.guiche-container label {
+    color: #334155;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    color: #334155;
+}
+
+#btn-gerar {
+    grid-column: span 3;
+    background: #0f172a;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.painel-ultimas {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.painel-ultimas h3 {
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+    color: #94a3b8;
+    text-transform: uppercase;
+}
+
+.mini-card {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 4px solid #38bdf8;
+}
+
+.historico {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+#lista-senhas {
+    overflow-y: auto;
+    list-style: none;
+    max-height: 500px;
+}
+
+#lista-senhas li {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 4px solid transparent;
+}
+
+.btn-acao {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-acao.rechamar {
+    background: #f59e0b;
+    margin-left: 5px;
+}
+
+.header-historico {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+#btn-limpar {
+    background: transparent;
+    border: 1px solid #ef4444;
+    color: #ef4444;
+    padding: 2px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+@keyframes flash {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.chamando {
+    animation: flash 0.4s ease-in-out 4;
+}

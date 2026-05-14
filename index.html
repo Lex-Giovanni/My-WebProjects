@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Painel de Atendimento Pro</title>
+</head>
+<body>
+    <div class="main-layout">
+        <div class="left-column">
+            <div class="container">
+                <h1>Sistema de Atendimento</h1>
+                <div class="datahora">
+                    <h2 id="data">--/--/--</h2>
+                    <h2 id="hora">00:00:00</h2>
+                </div>
+                <div class="senha-principal">
+                    <span class="label-senha" id="tipo-exibicao">AGUARDANDO</span>
+                    <div id="numero-senha">000</div>
+                    <div id="nome-exibicao">Inicie o atendimento</div>
+                </div>
+            </div>
+
+            <div class="guiche-container">
+                <div class="campo">
+                    <label>Nome do Cliente</label>
+                    <input type="text" id="nome-cliente" placeholder="Nome..." autocomplete="off">
+                </div>
+                <div class="campo">
+                    <label>Prioridade</label>
+                    <select id="prioridade">
+                        <option value="Normal" data-color="#38bdf8">Normal</option>
+                        <option value="PCD" data-color="#a855f7">PCD</option>
+                        <option value="Gestante" data-color="#ec4899">Gestante</option>
+                        <option value="Idoso" data-color="#f59e0b">Idoso</option>
+                        <option value="Prioritário" data-color="#10b981">Mãe/Criança</option>
+                    </select>
+                </div>
+                <div class="campo">
+                    <label>Guichê</label>
+                    <select id="guiche">
+                        <option value="1">01</option>
+                        <option value="2">02</option>
+                        <option value="3">03</option>
+                    </select>
+                </div>
+                <button id="btn-gerar">GERAR SENHA (FILA)</button>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <div class="painel-ultimas">
+                <h3>Painel de Chamada</h3>
+                <div id="ultimas-senhas-grid"></div>
+            </div>
+
+            <div class="historico">
+                <div class="header-historico">
+                    <h3>Fila de Espera / Histórico</h3>
+                    <button id="btn-limpar">Limpar</button>
+                </div>
+                <ul id="lista-senhas"></ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
